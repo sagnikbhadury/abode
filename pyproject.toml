@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abode"
+version = "0.1.0"
+description = "ABODE: Bayesian abundance-organization decomposition of spatial features in multiplexed tissue images"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sagnik Bhadury"}]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "cmdstanpy>=1.2"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+abode = ["stan/*.stan", "R/*.R"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

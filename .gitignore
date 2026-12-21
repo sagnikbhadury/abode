@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# compiled Stan programs
+src/abode/stan/*.exe
+# data and outputs are never committed
+*.csv
+*.pkl
+*.npz
+*.npy
+*.rds
+work/
+data/
+revision_outputs/
+src/abode/stan/field
+src/abode/stan/field_prior025
+src/abode/stan/asymmetry
+src/abode/stan/asymmetry_prior025
