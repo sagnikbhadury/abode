@@ -44,7 +44,7 @@ The package builds the per-image inputs from a cell table and fits the model wit
 ABODE needs Python 3.10 or later and CmdStan.
 
 ```bash
-# 1. the package (the repository is private for now: you need access to it)
+# 1. the package
 pip install git+https://github.com/sagnikbhadury/abode.git
 
 # 2. CmdStan, once per machine (needs a C++ toolchain; on Windows add --compiler to install one)
